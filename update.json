@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4.0",
-  "berkas": "AdzanQuran-1.4.0.apk",
-  "sha256": "da0548d5c67fe4b9e4f39daf1b5de9e14e30834c0cd48fab3f8078a12bb34648",
-  "catatan": "Satu halaman mushaf kini muat satu layar tanpa digulir. Kata yang menempel setelah tanda waqaf sudah diperbaiki."
+  "versionCode": 7,
+  "versionName": "1.6.0",
+  "berkas": "AdzanQuran-1.6.0.apk",
+  "sha256": "40d847e56197e779155d283c95502e8bbb0d8cac893fc3ca4806a685c372ef4f",
+  "catatan": "Mode siang dan malam, bagian Terakhir dibuka di tab Al-Quran, dan jawaban riset AI kini dicocokkan dengan ayat yang dibacanya."
 }

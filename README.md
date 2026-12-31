@@ -1,6 +1,6 @@
 # Adzan & Quran: unduhan
 
-Versi terbaru: [AdzanQuran-1.4.0.apk](https://raw.githubusercontent.com/syafmen/adzan-quran-rilis/main/AdzanQuran-1.4.0.apk)
+Versi terbaru: [AdzanQuran-1.6.0.apk](https://raw.githubusercontent.com/syafmen/adzan-quran-rilis/main/AdzanQuran-1.6.0.apk)
 
 Repo ini hanya berisi APK dan `update.json` yang dibaca aplikasi untuk menawarkan update.
 
