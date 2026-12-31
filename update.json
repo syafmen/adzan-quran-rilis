@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "berkas": "AdzanQuran-1.1.0.apk",
-  "sha256": "53577e0cef75765f6d2fdf0c35db88b3fb0dae726150edc08340f8849a9c0e94",
-  "catatan": "Mushaf tanpa terjemahan, sholawat tarhim, pilihan AI baru, riwayat percakapan, dan rincian sumber. Teks Arab dan terjemahan diperbarui."
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "berkas": "AdzanQuran-1.2.0.apk",
+  "sha256": "c9e127a78138a480d007056cbbfe835564bff7950b29ba69cc21527c11de43a9",
+  "catatan": "Pengingat sebelum adzan kini diucapkan, misalnya: Sepuluh menit lagi azan Isya. Nada alarm lama tetap bisa dipilih di Setelan."
 }
