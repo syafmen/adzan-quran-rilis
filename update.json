@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3.0",
-  "berkas": "AdzanQuran-1.3.0.apk",
-  "sha256": "e0e5c963a917c0a812c66dcf877a81d4dae60e3ee2a466c0874e76945bbf520a",
-  "catatan": "Halaman mushaf dibalik seperti membuka lembaran: geser ke kanan untuk berikutnya, ke kiri untuk sebelumnya. Tombol Sebelumnya kini di kiri dan Berikutnya di kanan."
+  "versionCode": 5,
+  "versionName": "1.4.0",
+  "berkas": "AdzanQuran-1.4.0.apk",
+  "sha256": "da0548d5c67fe4b9e4f39daf1b5de9e14e30834c0cd48fab3f8078a12bb34648",
+  "catatan": "Satu halaman mushaf kini muat satu layar tanpa digulir. Kata yang menempel setelah tanda waqaf sudah diperbaiki."
 }
