@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
-  "berkas": "AdzanQuran-1.2.0.apk",
-  "sha256": "c9e127a78138a480d007056cbbfe835564bff7950b29ba69cc21527c11de43a9",
-  "catatan": "Pengingat sebelum adzan kini diucapkan, misalnya: Sepuluh menit lagi azan Isya. Nada alarm lama tetap bisa dipilih di Setelan."
+  "versionCode": 4,
+  "versionName": "1.3.0",
+  "berkas": "AdzanQuran-1.3.0.apk",
+  "sha256": "e0e5c963a917c0a812c66dcf877a81d4dae60e3ee2a466c0874e76945bbf520a",
+  "catatan": "Halaman mushaf dibalik seperti membuka lembaran: geser ke kanan untuk berikutnya, ke kiri untuk sebelumnya. Tombol Sebelumnya kini di kiri dan Berikutnya di kanan."
 }
